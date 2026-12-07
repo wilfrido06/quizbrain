@@ -163,7 +163,7 @@
   <!-- ===================================================================== -->
   <script>
     const SITE_CONFIG = {
-      descargas: "+10,000",
+      descargas: "200+",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.suempresa.quizizzpro",
       rutaMascota: "assets/mascota.png",
       rutaLogo: "assets/logo.png",
@@ -280,7 +280,7 @@
           <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-1">
             <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-white border border-pastelLavender-200 text-xs font-extrabold text-indigo-950 shadow-2xs">
               <span id="hero-mini-icon" class="w-5 h-5 rounded-md overflow-hidden inline-flex items-center justify-center shrink-0"></span>
-              <span id="hero-downloads-pill">+10,000 descargas</span>
+              <span id="hero-downloads-pill">200+ descargas</span>
             </div>
             <span class="px-3 py-1.5 rounded-2xl bg-pastelMint-50 border border-pastelMint-300/70 text-xs font-extrabold text-pastelMint-700">
               🌍 10 Mundos
@@ -354,7 +354,7 @@
               <span>🚀</span> Comunidad Activa
             </span>
             <div id="stat-descargas" class="text-3xl sm:text-4xl font-black text-indigo-950 tracking-tight">
-              +10,000
+              200+
             </div>
             <span class="text-sm font-bold text-pastelLavender-700 mt-0.5">Descargas en Android</span>
           </div>
@@ -718,6 +718,28 @@
       </div>
     </section>
 
+    <section id="capturas" class="scroll-mt-20 space-y-5">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <h2 class="text-2xl sm:text-4xl font-black text-indigo-950 tracking-tight">Así se ve por dentro</h2>
+        <p class="text-sm sm:text-base text-indigo-900/75 font-medium">Capturas reales de la app en Android.</p>
+      </div>
+      <div id="shots-strip" class="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 px-1"></div>
+      <p class="text-center text-xs font-semibold text-indigo-900/50">Incluye anuncios y compras dentro de la app.</p>
+    </section>
+
+    <section id="evolucion" class="scroll-mt-20 space-y-5">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <h2 class="text-2xl sm:text-4xl font-black text-indigo-950 tracking-tight">Haz evolucionar tu cerebro</h2>
+        <p class="text-sm sm:text-base text-indigo-900/75 font-medium">Tu XP total sube tu rango: 7 cerebros, del Novato al Legendario.</p>
+      </div>
+      <div id="ranks-strip" class="flex gap-3 overflow-x-auto snap-x pb-4 px-1"></div>
+    </section>
+
+    <section id="proximamente" class="space-y-4">
+      <h2 class="text-center text-lg sm:text-2xl font-black text-indigo-950">Próximamente: 10 categorías más</h2>
+      <div id="soon-grid" class="grid grid-cols-2 sm:grid-cols-5 gap-2"></div>
+    </section>
+
     <!-- =================================================================== -->
     <!-- 7. SECCIÓN DE MISTERIO ("Y muchas sorpresas dentro...")              -->
     <!-- =================================================================== -->
@@ -926,6 +948,10 @@
     </p>
     <p class="text-xs sm:text-sm font-medium text-indigo-900/70">
       Desarrollado para mentes curiosas. Aprende jugando.
+    </p>
+    <p class="text-xs sm:text-sm font-bold text-pastelLavender-700 flex flex-wrap justify-center gap-x-4 gap-y-1">
+      <a href="https://sites.google.com/view/privacidad-quizbrain/p%C3%A1gina-principal" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2">Política de privacidad</a>
+      <a href="mailto:soporte.quizbrain@gmail.com" class="underline underline-offset-2">soporte.quizbrain@gmail.com</a>
     </p>
     <p class="text-xs text-indigo-900/50 pt-1">
       © <span id="current-year"></span> QuizBrain. Todos los derechos reservados. Disponible en Google Play para Android.
@@ -1377,107 +1403,21 @@
     // 4. EXPLORADOR INTERACTIVO DE LOS 10 MUNDOS
     // -----------------------------------------------------------------------
     const WORLDS_DATA = [
-      {
-        id: "historia",
-        name: "Historia",
-        icon: "🏛️",
-        bg: "bg-pastelPeach-50",
-        border: "border-pastelPeach-200",
-        accent: "text-pastelPeach-700",
-        desc: "Viaja desde las grandes civilizaciones antiguas hasta los acontecimientos que cambiaron el rumbo de la humanidad. Pon a prueba tu memoria cronológica y contexto histórico.",
-        example: "Retos sobre: Civilizaciones, fechas clave, inventos y líderes históricos."
-      },
-      {
-        id: "geografia",
-        name: "Geografía",
-        icon: "🌍",
-        bg: "bg-pastelMint-50",
-        border: "border-pastelMint-300",
-        accent: "text-pastelMint-700",
-        desc: "Recorre capitales, cordilleras, océanos, fronteras y maravillas naturales de los cinco continentes sin salir de tu teléfono.",
-        example: "Retos sobre: Capitales, ríos, banderas, relieves y países del mundo."
-      },
-      {
-        id: "ciencia",
-        name: "Ciencia",
-        icon: "🔬",
-        bg: "bg-pastelSky-50",
-        border: "border-pastelSky-200",
-        accent: "text-pastelSky-700",
-        desc: "Descubre los secretos del cuerpo humano, la física, la química y el cosmos con preguntas diseñadas para despertar tu curiosidad científica.",
-        example: "Retos sobre: Anatomía, elementos químicos, astronomía y biología."
-      },
-      {
-        id: "matematicas",
-        name: "Matemáticas",
-        icon: "📐",
-        bg: "bg-pastelLavender-50",
-        border: "border-pastelLavender-200",
-        accent: "text-pastelLavender-700",
-        desc: "Entrena el cálculo mental rápido, la lógica numérica y la geometría bajo presión del cronómetro.",
-        example: "Retos sobre: Agilidad numérica, secuencias lógicas y geometría."
-      },
-      {
-        id: "tecnologia",
-        name: "Tecnología",
-        icon: "💻",
-        bg: "bg-pastelSky-50",
-        border: "border-pastelSky-200",
-        accent: "text-pastelSky-700",
-        desc: "Desde los pioneros de la computación hasta la era digital moderna. Demuestra cuánto sabes sobre innovación y sistemas.",
-        example: "Retos sobre: Informática, pioneros tech, hardware y evolución digital."
-      },
-      {
-        id: "deportes",
-        name: "Deportes",
-        icon: "⚽",
-        bg: "bg-pastelMint-50",
-        border: "border-pastelMint-300",
-        accent: "text-pastelMint-700",
-        desc: "Revive hazañas olímpicas, mundiales históricos, récords imbatibles y reglas de las disciplinas más apasionantes del planeta.",
-        example: "Retos sobre: Fútbol, baloncesto, Juegos Olímpicos y récords mundiales."
-      },
-      {
-        id: "musica",
-        name: "Música",
-        icon: "🎵",
-        bg: "bg-pastelRose-50",
-        border: "border-pastelRose-200",
-        accent: "text-pastelRose-700",
-        desc: "Un recorrido sonoro por géneros inolvidables, compositores clásicos, bandas legendarias e instrumentos de todo el mundo.",
-        example: "Retos sobre: Teoría musical, artistas icónicos e historia de la música."
-      },
-      {
-        id: "cine",
-        name: "Cine",
-        icon: "🎬",
-        bg: "bg-pastelPeach-50",
-        border: "border-pastelPeach-200",
-        accent: "text-pastelPeach-700",
-        desc: "Para verdaderos amantes del séptimo arte: directores visionarios, películas premiadas y datos detrás de cámaras.",
-        example: "Retos sobre: Clásicos del cine, bandas sonoras y grandes producciones."
-      },
-      {
-        id: "biblica",
-        name: "Bíblica",
-        icon: "📜",
-        bg: "bg-pastelLavender-50",
-        border: "border-pastelLavender-200",
-        accent: "text-pastelLavender-700",
-        desc: "Explora relatos, personajes, libros y pasajes fundamentales del Antiguo y Nuevo Testamento con preguntas claras y respetuosas.",
-        example: "Retos sobre: Personajes bíblicos, parábolas, libros y eventos históricos."
-      },
-      {
-        id: "cultura",
-        name: "Cultura",
-        icon: "🎭",
-        bg: "bg-pastelRose-50",
-        border: "border-pastelRose-200",
-        accent: "text-pastelRose-700",
-        desc: "Preguntas de cultura general para ampliar lo que sabes de todo un poco.",
-        example: "Una categoría variada para mentes curiosas."
-      }
-    ];
+      { id: "historia",    name: "Historia",     file: "historia",    bg: "bg-orange-100",  border: "border-orange-300" },
+      { id: "geografia",   name: "Geografía",    file: "geografia",   bg: "bg-sky-100",     border: "border-sky-300" },
+      { id: "ciencia",     name: "Ciencia",      file: "ciencia",     bg: "bg-green-100",   border: "border-green-300" },
+      { id: "matematicas", name: "Matemáticas",  file: "matematicas", bg: "bg-pink-100",    border: "border-pink-300" },
+      { id: "tecnologia",  name: "Tecnología",   file: "tecnologia",  bg: "bg-slate-100",   border: "border-slate-300" },
+      { id: "deportes",    name: "Deportes",     file: "deportes",    bg: "bg-emerald-100", border: "border-emerald-300" },
+      { id: "musica",      name: "Música",       file: "musica",      bg: "bg-purple-100",  border: "border-purple-300" },
+      { id: "cine",        name: "Cine",         file: "cine",        bg: "bg-rose-100",    border: "border-rose-300" },
+      { id: "biblica",     name: "Bíblica",      file: "biblia",      bg: "bg-amber-100",   border: "border-amber-300" },
+      { id: "cultura",     name: "Cultura",      file: "cultura",     bg: "bg-teal-100",    border: "border-teal-300" }
+    ].map(w => ({
+      ...w,
+      desc: `Preguntas de ${w.name} para jugar contra el reloj. Cada acierto suma XP y te acerca al siguiente cerebro.`,
+      example: "3 vidas • cronómetro por pregunta • XP por acierto"
+    }));
 
     let activeWorldId = "historia";
 
@@ -1497,7 +1437,7 @@
             ? 'bg-pastelLavender-500 text-white border-pastelLavender-600 border-b-indigo-900 shadow-sm scale-[1.02]'
             : 'bg-white hover:bg-pastelLavender-50 text-indigo-950 border-pastelLavender-200 border-b-pastelLavender-200'
         }`;
-        btn.innerHTML = `<span>${world.icon}</span><span>${world.name}</span>`;
+        btn.innerHTML = `<img src="assets/categorias/${world.file}.png" alt="" class="w-6 h-6 object-contain" onerror="this.style.display='none'"><span>${world.name}</span>`;
         btn.addEventListener('click', () => {
           activeWorldId = world.id;
           renderWorldsExplorer();
@@ -1514,7 +1454,7 @@
       const exampleEl = document.getElementById('world-detail-example');
 
       iconBox.className = `w-16 h-16 sm:w-20 sm:h-20 rounded-3xl ${world.bg} border-2 ${world.border} border-b-4 flex items-center justify-center text-4xl shrink-0`;
-      iconBox.textContent = world.icon;
+      iconBox.innerHTML = `<img src="assets/categorias/${world.file}.png" alt="${world.name}" class="w-12 h-12 sm:w-14 sm:h-14 object-contain" onerror="this.style.display='none'">`;
       titleEl.textContent = world.name;
       descEl.textContent = world.desc;
       exampleEl.textContent = world.example;
@@ -1537,6 +1477,64 @@
         }
       }, { passive: true });
     }
+const SHOTS = [
+  ['inicio', 'Inicio'],
+  ['partida', 'Partida'],
+  ['relampago', 'Desafío Relámpago'],
+  ['ranking', 'Ranking Global'],
+  ['repaso', 'Área de Repaso'],
+  ['perfil', 'Tu perfil']
+];
+const RANKS = [['Novato','novato','25 mil'],['Aprendiz','aprendiz','75 mil'],['Ágil','agil','200 mil'],['Brillante','brillante','350 mil'],['Maestro','maestro','650 mil'],['Sabio','sabio','1,5 M'],['Legendario','legendario','3 M']];
+const SOON = ['Idiomas','Mitología','Mundo Animal','Arte','Literatura','Gastronomía','Videojuegos','Cultura Pop','Acertijos','Astronomía'];
+const FAQ = [
+  ['¿QuizBrain es gratis?', 'Sí. Se descarga gratis desde Google Play y puedes jugar las 10 categorías sin pagar. Incluye anuncios y compras dentro de la app.'],
+  ['¿Necesito crear una cuenta?', 'No para empezar a jugar. Con Google o correo guardas tu progreso en la nube. El Desafío Relámpago sí requiere cuenta.'],
+  ['¿Cómo funciona el Área de Repaso?', 'Cada pregunta que fallas se guarda. Luego las repasas, y si limpias todos tus errores recibes 25 monedas.'],
+  ['¿Cada cuánto se actualiza el Ranking Global?', 'Cada 24 horas. Muestra el Top 25.'],
+  ['¿Necesito internet?', 'Para el ranking, el Desafío Relámpago y guardar tu progreso en la nube sí necesitas conexión.']
+];
+
+function renderShots() {
+  const el = document.getElementById('shots-strip');
+  if (!el) return;
+  el.innerHTML = SHOTS.map(([f, n]) => `
+    <figure class="shrink-0 snap-center text-center space-y-2">
+      <img src="${encodeURI('assets/capturas/' + f + '.jpg')}" alt="Captura de ${n}" loading="lazy"
+           class="h-[420px] w-auto rounded-3xl border-2 border-pastelLavender-200 shadow-md bg-white" onerror="this.closest('figure').style.display='none'">
+      <figcaption class="text-xs font-extrabold text-pastelLavender-700">${n}</figcaption>
+    </figure>`).join('');
+}
+
+function renderRanks() {
+  const el = document.getElementById('ranks-strip');
+  if (!el) return;
+  el.innerHTML = RANKS.map(([n, f, xp]) => `
+    <div class="shrink-0 snap-center w-[128px] rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-[6px] p-3 text-center">
+      <img src="assets/evolucion/cerebro_${f}.png" alt="Cerebro ${n}" loading="lazy" class="w-full aspect-square object-contain mb-2" onerror="this.style.display='none'">
+      <span class="block text-xs font-black text-indigo-950 leading-tight">${n}</span>
+      <span class="block text-[11px] font-bold text-pastelLavender-600">${xp} XP</span>
+    </div>`).join('');
+}
+
+function renderSoon() {
+  const el = document.getElementById('soon-grid');
+  if (!el) return;
+  el.innerHTML = SOON.map(n => `<div class="rounded-2xl bg-white border-2 border-pastelLavender-100 px-3 py-2 text-center text-xs font-extrabold text-indigo-900/60">${n}</div>`).join('');
+}
+
+function renderFaq() {
+  const el = document.getElementById('faq-container');
+  if (!el) return;
+  el.innerHTML = FAQ.map(([q, a]) => `
+    <details class="group rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-5 open:bg-pastelLavender-50/40 transition-colors">
+      <summary class="flex items-center justify-between gap-3 font-extrabold text-indigo-950 text-base cursor-pointer list-none">
+        <span>${q}</span>
+        <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
+      </summary>
+      <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">${a}</p>
+    </details>`).join('');
+}
 
     // -----------------------------------------------------------------------
     // ARRANQUE AL CARGAR LA PÁGINA
@@ -1548,6 +1546,10 @@
       renderWorldsExplorer();
       updateWorldDetail(WORLDS_DATA[0]);
       initFloatingBarScroll();
+      renderShots();
+      renderRanks();
+      renderSoon();
+      renderFaq();
     });
   </script>
 </body>
