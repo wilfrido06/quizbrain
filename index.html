@@ -17,9 +17,6 @@
   
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Tone.js para efectos de sonido suaves opcionales en el simulador -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
 
   <script>
     tailwind.config = {
@@ -318,7 +315,7 @@
                 <span class="text-xl leading-none">🪙</span>
                 <div class="text-left leading-tight">
                   <span class="block text-[10px] font-bold uppercase tracking-wider text-pastelPeach-700/70">Recompensa</span>
-                  <span class="block text-xs sm:text-sm font-black text-pastelPeach-700">+250 Monedas</span>
+                  <span class="block text-xs sm:text-sm font-black text-pastelPeach-700">Hasta +100 Monedas</span>
                 </div>
               </div>
 
@@ -326,8 +323,8 @@
               <div class="animate-float-slow absolute -bottom-4 -right-3 sm:-right-5 px-3.5 py-2 rounded-2xl bg-pastelSky-50 border-2 border-pastelSky-200 border-b-4 border-b-pastelSky-600/40 shadow-md flex items-center gap-2">
                 <span class="text-xl leading-none">💎</span>
                 <div class="text-left leading-tight">
-                  <span class="block text-[10px] font-bold uppercase tracking-wider text-pastelSky-700/70">Racha Diaria</span>
-                  <span class="block text-xs sm:text-sm font-black text-pastelSky-700">Diamantes</span>
+                  <span class="block text-[10px] font-bold uppercase tracking-wider text-pastelSky-700/70">Regalo semanal</span>
+                  <span class="block text-xs sm:text-sm font-black text-pastelSky-700">1 Diamante</span>
                 </div>
               </div>
 
@@ -545,7 +542,7 @@
           </div>
           <div class="pt-2 flex items-center gap-2 text-xs font-extrabold text-pastelLavender-700">
             <span class="px-2.5 py-1 rounded-xl bg-white/80 border border-pastelLavender-200">❤️ 3 Vidas</span>
-            <span class="px-2.5 py-1 rounded-xl bg-white/80 border border-pastelLavender-200">🔥 Multiplicador de racha</span>
+            <span class="px-2.5 py-1 rounded-xl bg-white/80 border border-pastelLavender-200">🔥 +15 XP cada 5 seguidas</span>
           </div>
         </article>
 
@@ -1179,28 +1176,29 @@
       locked: false
     };
 
-    // Sonidos sintetizados suaves con Tone.js (sin archivos externos)
     function playSoftTone(isCorrect) {
       try {
-        if (typeof Tone === 'undefined') return;
-        if (Tone.context.state !== 'running') {
-          Tone.start();
-        }
-        const synth = new Tone.Synth({
-          oscillator: { type: "triangle" },
-          envelope: { attack: 0.01, decay: 0.15, sustain: 0.05, release: 0.2 }
-        }).toDestination();
-        synth.volume.value = -12;
-
-        if (isCorrect) {
-          synth.triggerAttackRelease("C5", "16n");
-          setTimeout(() => synth.triggerAttackRelease("G5", "16n"), 90);
-        } else {
-          synth.triggerAttackRelease("E3", "8n");
-        }
-      } catch (e) {
-        // Silenciar si el navegador bloquea audio sin interacción previa
-      }
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        window._qbAc = window._qbAc || new AC();
+        const ctx = window._qbAc;
+        if (ctx.state === 'suspended') ctx.resume();
+        const beep = (freq, start, dur) => {
+          const o = ctx.createOscillator(), g = ctx.createGain();
+          o.type = 'triangle';
+          o.frequency.value = freq;
+          const t = ctx.currentTime + start;
+          g.gain.setValueAtTime(0.0001, t);
+          g.gain.exponentialRampToValueAtTime(0.12, t + 0.01);
+          g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+          o.connect(g);
+          g.connect(ctx.destination);
+          o.start(t);
+          o.stop(t + dur + 0.02);
+        };
+        if (isCorrect) { beep(523.25, 0, 0.14); beep(783.99, 0.09, 0.18); }
+        else { beep(164.81, 0, 0.25); }
+      } catch (e) {}
     }
 
     function spawnPastelConfetti() {
@@ -1476,8 +1474,8 @@
         bg: "bg-pastelRose-50",
         border: "border-pastelRose-200",
         accent: "text-pastelRose-700",
-        desc: "Arte, literatura universal, mitología, idiomas y tradiciones que enriquecen el saber general de toda mente curiosa.",
-        example: "Retos sobre: Literatura, pintura, mitología y tradiciones globales."
+        desc: "Preguntas de cultura general para ampliar lo que sabes de todo un poco.",
+        example: "Una categoría variada para mentes curiosas."
       }
     ];
 
