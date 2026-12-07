@@ -6,6 +6,10 @@
   <title>QuizBrain | Desarrollado para mentes curiosas. Aprende jugando.</title>
   <meta name="description" content="Descarga QuizBrain en Android. Pon a prueba tu agilidad mental con 10 categorías, desafíos relámpago diarios, ranking mundial Top 25 y curiosidades interactivas.">
   
+  <!-- Favicon e Icono de App -->
+  <link rel="icon" type="image/png" href="assets/icono.png">
+  <link rel="apple-touch-icon" href="assets/icono.png">
+  
   <!-- Google Fonts: Outfit -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -171,23 +175,27 @@
   </script>
 
   <!-- ===================================================================== -->
-  <!-- 1. BARRA SUPERIOR FIJA (Header compacto móvil)                        -->
+  <!-- 1. BARRA SUPERIOR FLOTANTE ESTILO PÍLDORA (Icono + Logo Oficial)      -->
   <!-- ===================================================================== -->
-  <header class="sticky top-0 z-40 w-full bg-[#FAF9F6]/90 backdrop-blur-md border-b-2 border-pastelLavender-100">
-    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
-      <!-- Marca e Icono -->
-      <a href="#" class="flex items-center gap-2.5 group focus:outline-none">
-        <div id="header-icon-container" class="w-10 h-10 rounded-2xl bg-pastelLavender-100 border-b-4 border-pastelLavender-200 flex items-center justify-center overflow-hidden shadow-sm shrink-0">
+  <header class="sticky top-2.5 sm:top-4 z-40 px-3 sm:px-4">
+    <div class="max-w-5xl mx-auto px-3.5 sm:px-5 h-16 sm:h-[72px] rounded-3xl bg-[#FAF9F6]/92 backdrop-blur-md border-2 border-pastelLavender-200/80 border-b-4 border-b-pastelLavender-200 shadow-sm flex items-center justify-between gap-2 sm:gap-4">
+      
+      <!-- Marca: Icono Oficial (icono.png) + Logotipo Oficial (logo.png) -->
+      <a href="#" class="flex items-center gap-2.5 sm:gap-3 group focus:outline-none min-w-0">
+        <div id="header-icon-container" class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-pastelLavender-100 border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-500/30 flex items-center justify-center overflow-hidden shadow-2xs shrink-0">
           <img 
             id="img-icono" 
             alt="Icono oficial de QuizBrain" 
             class="w-full h-full object-cover"
-            onerror="renderFallbackIcon(this.parentElement)"
           >
         </div>
-        <span class="font-black text-xl tracking-tight text-indigo-950">
-          QUIZ<span class="text-pastelLavender-600">BRAIN</span>
-        </span>
+        <div id="header-logo-container" class="flex items-center shrink-0">
+          <img 
+            id="img-logo" 
+            alt="Logotipo oficial de QuizBrain" 
+            class="h-7 sm:h-9 w-auto max-w-[140px] sm:max-w-[185px] object-contain drop-shadow-2xs"
+          >
+        </div>
       </a>
 
       <!-- Navegación rápida desktop -->
@@ -195,7 +203,7 @@
         <a href="#simulador" class="hover:text-pastelLavender-600 transition-colors">Mini-Reto</a>
         <a href="#funciones" class="hover:text-pastelLavender-600 transition-colors">¿Cómo funciona?</a>
         <a href="#mundos" class="hover:text-pastelLavender-600 transition-colors">10 Mundos</a>
-        <a href="#comunidad" class="hover:text-pastelLavender-600 transition-colors">Comunidad</a>
+        <a href="#faq" class="hover:text-pastelLavender-600 transition-colors">Preguntas</a>
       </nav>
 
       <!-- Botón táctil pastel Descargar -->
@@ -203,7 +211,7 @@
         data-play-link 
         target="_blank" 
         rel="noopener noreferrer"
-        class="tactile-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-pastelMint-100 hover:bg-pastelMint-300/60 text-pastelMint-700 font-extrabold text-sm border-2 border-pastelMint-300 border-b-4 border-b-pastelMint-600/40 shadow-sm"
+        class="tactile-btn inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-2xl bg-pastelMint-100 hover:bg-pastelMint-300/60 text-pastelMint-700 font-extrabold text-xs sm:text-sm border-2 border-pastelMint-300 border-b-4 border-b-pastelMint-600/40 shadow-2xs shrink-0"
       >
         <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z"/>
@@ -216,7 +224,7 @@
   <main class="max-w-5xl mx-auto px-4 pt-6 sm:pt-10 space-y-14 sm:space-y-20">
 
     <!-- =================================================================== -->
-    <!-- 2. HERO PRINCIPAL ASIMÉTRICO (Mobile-First)                         -->
+    <!-- 2. HERO PRINCIPAL ESTILO SKETCHSTEPS (Aireado y Mobile-First)         -->
     <!-- =================================================================== -->
     <section class="relative">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
@@ -224,26 +232,16 @@
         <!-- Columna de Identidad, Lema y CTAs -->
         <div class="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left space-y-5">
           
-          <!-- Píldora superior de estudio -->
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-pastelLavender-50 border-2 border-pastelLavender-200 text-pastelLavender-700 text-xs sm:text-sm font-extrabold tracking-wide shadow-xs">
+          <!-- Píldora superior de estudio + App Badge móvil -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-pastelLavender-50 border-2 border-pastelLavender-200 text-pastelLavender-700 text-xs sm:text-sm font-extrabold tracking-wide shadow-2xs">
             <span class="w-2 h-2 rounded-full bg-pastelMint-600 animate-ping"></span>
             <span>TRIVIA &amp; AGILIDAD MENTAL EN ANDROID</span>
           </div>
 
-          <!-- Logo Oficial (con fallback SVG 3D brillante) -->
-          <div id="hero-logo-container" class="w-full max-w-[300px] sm:max-w-[350px] flex items-center justify-center lg:justify-start">
-            <img 
-              id="img-logo" 
-              alt="Logotipo oficial de QuizBrain" 
-              class="w-full h-auto max-h-28 object-contain drop-shadow-sm"
-              onerror="renderFallbackLogo(this.parentElement)"
-            >
-          </div>
-
-          <!-- Lema Oficial del Juego -->
-          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-indigo-950 leading-[1.12] tracking-tight">
+          <!-- Lema Oficial del Juego (Protagonista limpio sin logo duplicado) -->
+          <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-black text-indigo-950 leading-[1.08] tracking-tight">
             Desarrollado para mentes curiosas. 
-            <span class="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-pastelLavender-600 via-pastelSky-600 to-pastelMint-600">
+            <span class="block mt-1.5 text-transparent bg-clip-text bg-gradient-to-r from-pastelLavender-600 via-pastelSky-600 to-pastelMint-600">
               Aprende jugando.
             </span>
           </h1>
@@ -252,18 +250,24 @@
             Pon a prueba tus reflejos contra el reloj, explora 10 mundos del conocimiento, aprende de tus propios errores y escala posiciones en el ranking mundial.
           </p>
 
-          <!-- Botonera Principal Táctil (Optimizada para el pulgar) -->
+          <!-- Botonera Principal Táctil con Insignia Oficial Google Play -->
           <div class="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
             <a 
               data-play-link 
               target="_blank" 
               rel="noopener noreferrer"
-              class="tactile-btn flex items-center justify-center gap-3 px-7 py-4 rounded-3xl bg-pastelLavender-500 hover:bg-pastelLavender-600 text-white font-extrabold text-base sm:text-lg border-2 border-pastelLavender-600 border-b-[6px] border-b-indigo-900 shadow-md"
+              class="tactile-btn flex items-center justify-center gap-3 px-6 py-3.5 rounded-3xl bg-indigo-950 hover:bg-indigo-900 text-white border-2 border-indigo-900 border-b-[6px] border-b-pastelLavender-600 shadow-md"
             >
-              <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z"/>
+              <svg class="w-7 h-7 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#38BDF8" d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92z"/>
+                <path fill="#34D399" d="M16.802 8.99L5.864 2.658l8.635 8.635 2.303-2.303z"/>
+                <path fill="#FBBF24" d="M20.498 10.27l-2.807-1.626L15.206 12l2.485 2.491 2.808-1.626a1 1 0 0 0 0-1.73z"/>
+                <path fill="#FB7185" d="M5.864 21.342l10.937-6.333-2.302-2.302-8.635 8.635z"/>
               </svg>
-              <span>Descargar en Google Play</span>
+              <div class="text-left leading-tight">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-indigo-200">Disponible en</span>
+                <span class="block text-base sm:text-lg font-black tracking-tight">Google Play</span>
+              </div>
             </a>
 
             <a 
@@ -273,6 +277,20 @@
               <span>⚡</span>
               <span>Probar Mini-Reto</span>
             </a>
+          </div>
+
+          <!-- Micro-píldoras de confianza + Icono de app visible en móvil -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-1">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-white border border-pastelLavender-200 text-xs font-extrabold text-indigo-950 shadow-2xs">
+              <span id="hero-mini-icon" class="w-5 h-5 rounded-md overflow-hidden inline-flex items-center justify-center shrink-0"></span>
+              <span id="hero-downloads-pill">+10,000 descargas</span>
+            </div>
+            <span class="px-3 py-1.5 rounded-2xl bg-pastelMint-50 border border-pastelMint-300/70 text-xs font-extrabold text-pastelMint-700">
+              🌍 10 Mundos
+            </span>
+            <span class="px-3 py-1.5 rounded-2xl bg-pastelSky-50 border border-pastelSky-200 text-xs font-extrabold text-pastelSky-700">
+              📱 Gratis en Android
+            </span>
           </div>
         </div>
 
@@ -292,7 +310,6 @@
                   id="img-mascota" 
                   alt="Mascota oficial de QuizBrain" 
                   class="w-full h-full object-contain drop-shadow-md"
-                  onerror="renderFallbackMascot(this.parentElement)"
                 >
               </div>
 
@@ -780,6 +797,52 @@
     </section>
 
     <!-- =================================================================== -->
+    <!-- 7.5 PREGUNTAS FRECUENTES (Acordeón limpio estilo SketchSteps)        -->
+    <!-- =================================================================== -->
+    <section id="faq" class="scroll-mt-24 space-y-6 max-w-3xl mx-auto">
+      <div class="text-center space-y-2">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-pastelSky-100 border border-pastelSky-200 text-pastelSky-700 text-xs font-extrabold uppercase tracking-wider">
+          Dudas Rápidas
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-black text-indigo-950 tracking-tight">
+          Preguntas Frecuentes
+        </h2>
+      </div>
+
+      <div class="space-y-3" id="faq-container">
+        <details class="group rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-5 open:bg-pastelLavender-50/40 transition-colors">
+          <summary class="flex items-center justify-between gap-3 font-extrabold text-indigo-950 text-base cursor-pointer list-none">
+            <span>¿QuizBrain es gratis para jugar en Android?</span>
+            <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">
+            ¡Sí! Puedes descargar QuizBrain gratis desde Google Play y disfrutar de las 10 categorías, el Desafío Relámpago Diario, el Área de Repaso Inteligente, las curiosidades interactivas y el Ranking Mundial Top 25 sin pagar nada.
+          </p>
+        </details>
+
+        <details class="group rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-5 open:bg-pastelLavender-50/40 transition-colors">
+          <summary class="flex items-center justify-between gap-3 font-extrabold text-indigo-950 text-base cursor-pointer list-none">
+            <span>¿Cómo funciona el Área de Repaso Inteligente?</span>
+            <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">
+            Cada vez que fallas una pregunta en batalla, la app la guarda automáticamente en tu zona de repaso. Luego puedes volver a practicarla sin presión de tiempo para memorizar la respuesta correcta y recuperar monedas.
+          </p>
+        </details>
+
+        <details class="group rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-5 open:bg-pastelLavender-50/40 transition-colors">
+          <summary class="flex items-center justify-between gap-3 font-extrabold text-indigo-950 text-base cursor-pointer list-none">
+            <span>¿Cada cuánto se reinicia el Ranking Mundial Top 25?</span>
+            <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">
+            La tabla global se actualiza en ciclos de 24 horas compitiendo por puntos de experiencia (XP), permitiendo que cualquier jugador constante pueda escalar posiciones todos los días.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
     <!-- 8. COMUNIDAD OFICIAL (Redes Sociales) Y FOOTER                      -->
     <!-- =================================================================== -->
     <section id="comunidad" class="scroll-mt-20 space-y-6">
@@ -972,33 +1035,18 @@
     function renderFallbackLogo(container) {
       if (!container) return;
       container.innerHTML = `
-        <svg viewBox="0 0 380 110" class="w-full h-auto max-h-28" aria-label="Logotipo ilustrado de QuizBrain">
+        <svg viewBox="0 0 230 56" class="h-7 sm:h-9 w-auto" aria-label="Logotipo ilustrado de QuizBrain">
           <defs>
             <linearGradient id="logoBox" x1="0%" y1="0%" x2="100%" y2="100%">
               <stop offset="0%" stop-color="#6366F1"/>
               <stop offset="100%" stop-color="#4338CA"/>
             </linearGradient>
-            <linearGradient id="logoGold" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#FEF3C7"/>
-              <stop offset="100%" stop-color="#F59E0B"/>
-            </linearGradient>
           </defs>
-          <!-- Placa 3D brillante -->
-          <rect x="8" y="14" width="364" height="84" rx="26" fill="#312E81"/>
-          <rect x="8" y="8" width="364" height="84" rx="26" fill="url(#logoBox)" stroke="#C7D2FE" stroke-width="3"/>
-          
-          <!-- Moneda izquierda -->
-          <circle cx="42" cy="50" r="18" fill="url(#logoGold)" stroke="#92400E" stroke-width="2.5"/>
-          <text x="42" y="56" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="900" font-size="18" fill="#78350F">★</text>
-
-          <!-- Texto QUIZBRAIN -->
-          <text x="190" y="61" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="900" font-size="36" letter-spacing="1" fill="#FFFFFF">
+          <rect x="2" y="6" width="226" height="46" rx="16" fill="#312E81"/>
+          <rect x="2" y="2" width="226" height="46" rx="16" fill="url(#logoBox)" stroke="#C7D2FE" stroke-width="2.5"/>
+          <text x="115" y="33" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="900" font-size="25" letter-spacing="0.8" fill="#FFFFFF">
             QUIZ<tspan fill="#FDE68A">BRAIN</tspan>
           </text>
-
-          <!-- Diamante derecho -->
-          <polygon points="338,32 354,48 338,68 322,48" fill="#67E8F9" stroke="#0E7490" stroke-width="2.5" stroke-linejoin="round"/>
-          <polygon points="338,32 346,48 338,68 330,48" fill="#CFFAFE" opacity="0.7"/>
         </svg>
       `;
     }
@@ -1023,32 +1071,62 @@
     }
 
     // -----------------------------------------------------------------------
-    // 2. INICIALIZACIÓN DE CONFIGURACIÓN CENTRALIZADA (SITE_CONFIG)
+    // 2. CARGA INTELIGENTE DE IMÁGENES Y CONFIGURACIÓN (SITE_CONFIG)
     // -----------------------------------------------------------------------
+    function loadImageWithFallbacks(imgElement, candidates, onFinalFail, onEachSuccess) {
+      if (!imgElement) return;
+      let attempt = 0;
+
+      function tryNext() {
+        if (attempt >= candidates.length) {
+          onFinalFail(imgElement.parentElement);
+          if (onEachSuccess) onEachSuccess();
+          return;
+        }
+        imgElement.src = candidates[attempt];
+        attempt += 1;
+      }
+
+      imgElement.onerror = tryNext;
+      imgElement.onload = () => {
+        if (onEachSuccess) onEachSuccess();
+      };
+
+      tryNext();
+    }
+
     function applySiteConfig() {
       // Descargas
       const descargasEl = document.getElementById('stat-descargas');
       if (descargasEl) descargasEl.textContent = SITE_CONFIG.descargas;
+
+      const heroPillEl = document.getElementById('hero-downloads-pill');
+      if (heroPillEl) heroPillEl.textContent = `${SITE_CONFIG.descargas} descargas`;
 
       // Enlaces hacia Google Play
       document.querySelectorAll('[data-play-link]').forEach(link => {
         link.href = SITE_CONFIG.playStoreUrl;
       });
 
-      // Rutas de imágenes locales
-      const imgMascota = document.getElementById('img-mascota');
-      if (imgMascota) imgMascota.src = SITE_CONFIG.rutaMascota;
+      // Carga inteligente de Mascota, Logo e Icono (resuelve diferencias de mayúsculas/minúsculas en GitHub)
+      loadImageWithFallbacks(
+        document.getElementById('img-mascota'),
+        [SITE_CONFIG.rutaMascota, 'assets/Mascota.png', 'mascota.png'],
+        renderFallbackMascot
+      );
 
-      const imgLogo = document.getElementById('img-logo');
-      if (imgLogo) imgLogo.src = SITE_CONFIG.rutaLogo;
+      loadImageWithFallbacks(
+        document.getElementById('img-logo'),
+        [SITE_CONFIG.rutaLogo, 'assets/Logo.png', 'logo.png'],
+        renderFallbackLogo
+      );
 
-      const imgIcono = document.getElementById('img-icono');
-      if (imgIcono) {
-        imgIcono.src = SITE_CONFIG.rutaIcono;
-        // Sincronizar icono flotante móvil tras cargar o fallar
-        imgIcono.addEventListener('load', syncFloatingIcon);
-        imgIcono.addEventListener('error', syncFloatingIcon);
-      }
+      loadImageWithFallbacks(
+        document.getElementById('img-icono'),
+        [SITE_CONFIG.rutaIcono, 'assets/Icono.png', 'assets/icon.png', 'icono.png'],
+        renderFallbackIcon,
+        syncFloatingIcon
+      );
 
       // Año actual en footer
       const yearEl = document.getElementById('current-year');
@@ -1058,8 +1136,12 @@
     function syncFloatingIcon() {
       const source = document.getElementById('header-icon-container');
       const target = document.getElementById('floating-icon-container');
+      const heroMiniTarget = document.getElementById('hero-mini-icon');
       if (source && target) {
         target.innerHTML = source.innerHTML;
+      }
+      if (source && heroMiniTarget) {
+        heroMiniTarget.innerHTML = source.innerHTML;
       }
     }
 
