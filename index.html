@@ -6,6 +6,20 @@
   <title>QuizBrain | Desarrollado para mentes curiosas. Aprende jugando.</title>
   <meta name="description" content="Descarga QuizBrain en Android. Pon a prueba tu agilidad mental con 10 categorías, desafíos relámpago diarios, ranking mundial Top 25 y curiosidades interactivas.">
   
+  <link rel="canonical" href="https://wilfrido06.github.io/quizbrain/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="QuizBrain">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="QuizBrain | Desarrollado para mentes curiosas. Aprende jugando.">
+  <meta property="og:description" content="Trivia y agilidad mental en Android: 10 categorías, Desafío Relámpago, Área de Repaso y Ranking Global Top 25.">
+  <meta property="og:url" content="https://wilfrido06.github.io/quizbrain/">
+  <meta property="og:image" content="https://wilfrido06.github.io/quizbrain/assets/mascota.png">
+  <meta property="og:image:alt" content="Mascota de QuizBrain, un cerebro sonriente">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="QuizBrain | Aprende jugando">
+  <meta name="twitter:description" content="Trivia y agilidad mental en Android. Descárgalo gratis en Google Play.">
+  <meta name="twitter:image" content="https://wilfrido06.github.io/quizbrain/assets/mascota.png">
+
   <!-- Favicon e Icono de App -->
   <link rel="icon" type="image/png" href="assets/icono.png">
   <link rel="apple-touch-icon" href="assets/icono.png">
@@ -15,84 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Outfit', 'sans-serif'],
-          },
-          colors: {
-            cream: {
-              DEFAULT: '#FAF9F6',
-              dark: '#F3F1EC',
-            },
-            pastelLavender: {
-              50: '#EEF2FF',
-              100: '#E0E7FF',
-              200: '#C7D2FE',
-              500: '#6366F1',
-              600: '#4F46E5',
-              700: '#4338CA',
-            },
-            pastelMint: {
-              50: '#ECFDF5',
-              100: '#D1FAE5',
-              300: '#6EE7B7',
-              600: '#059669',
-              700: '#047857',
-            },
-            pastelPeach: {
-              50: '#FFFBEB',
-              100: '#FEF3C7',
-              200: '#FDE68A',
-              600: '#D97706',
-              700: '#B45309',
-            },
-            pastelRose: {
-              50: '#FFF1F2',
-              100: '#FFE4E6',
-              200: '#FECDD3',
-              600: '#E11D48',
-              700: '#BE123C',
-            },
-            pastelSky: {
-              50: '#ECFEFF',
-              100: '#CFFAFE',
-              200: '#BAE6FD',
-              600: '#0891B2',
-              700: '#0E7490',
-            }
-          },
-          animation: {
-            'float-slow': 'float 4.5s ease-in-out infinite',
-            'float-delayed': 'float 5s ease-in-out 1.8s infinite',
-            'pulse-soft': 'pulseSoft 3s ease-in-out infinite',
-            'shake': 'shake 0.4s cubic-bezier(.36,.07,.19,.97) both',
-          },
-          keyframes: {
-            float: {
-              '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
-              '50%': { transform: 'translateY(-8px) rotate(2deg)' },
-            },
-            pulseSoft: {
-              '0%, 100%': { transform: 'scale(1)' },
-              '50%': { transform: 'scale(1.03)' },
-            },
-            shake: {
-              '10%, 90%': { transform: 'translate3d(-2px, 0, 0)' },
-              '20%, 80%': { transform: 'translate3d(4px, 0, 0)' },
-              '30%, 50%, 70%': { transform: 'translate3d(-6px, 0, 0)' },
-              '40%, 60%': { transform: 'translate3d(6px, 0, 0)' }
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="tailwind.css">
 
   <style>
     /* Patrón sutil de nodos y conexiones neuronales sobre fondo crema cálido */
@@ -238,7 +175,7 @@
           <!-- Lema Oficial del Juego (Protagonista limpio sin logo duplicado) -->
           <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-black text-indigo-950 leading-[1.08] tracking-tight">
             Desarrollado para mentes curiosas. 
-            <span class="block mt-1.5 text-transparent bg-clip-text bg-gradient-to-r from-pastelLavender-600 via-pastelSky-600 to-pastelMint-600">
+            <span class="block mt-1.5 pb-2 leading-[1.2] text-transparent bg-clip-text bg-gradient-to-r from-pastelLavender-600 via-pastelSky-600 to-pastelMint-600"></span>
               Aprende jugando.
             </span>
           </h1>
@@ -278,10 +215,6 @@
 
           <!-- Micro-píldoras de confianza + Icono de app visible en móvil -->
           <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-1">
-            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-white border border-pastelLavender-200 text-xs font-extrabold text-indigo-950 shadow-2xs">
-              <span id="hero-mini-icon" class="w-5 h-5 rounded-md overflow-hidden inline-flex items-center justify-center shrink-0"></span>
-              <span id="hero-downloads-pill">200+ descargas</span>
-            </div>
             <span class="px-3 py-1.5 rounded-2xl bg-pastelMint-50 border border-pastelMint-300/70 text-xs font-extrabold text-pastelMint-700">
               🌍 10 Mundos
             </span>
@@ -344,42 +277,28 @@
     <!-- =================================================================== -->
     <!-- 3. APARTADO DESTACADO DE DESCARGAS E IMPACTO                        -->
     <!-- =================================================================== -->
-    <section aria-label="Impacto y comunidad de jugadores">
-      <div class="rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-[6px] border-b-pastelLavender-200 p-5 sm:p-7 shadow-sm">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-center">
-          
-          <!-- Tarjeta Protagonista: Contador editable de descargas -->
-          <div class="sm:col-span-2 lg:col-span-1 rounded-3xl bg-pastelLavender-50 border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-500/40 p-4 text-center flex flex-col justify-center">
-            <span class="inline-flex items-center justify-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-pastelLavender-600 mb-1">
-              <span>🚀</span> Comunidad Activa
-            </span>
-            <div id="stat-descargas" class="text-3xl sm:text-4xl font-black text-indigo-950 tracking-tight">
-              200+
-            </div>
-            <span class="text-sm font-bold text-pastelLavender-700 mt-0.5">Descargas en Android</span>
-          </div>
-
-          <!-- Métrica 2: 10 Categorías -->
-          <div class="rounded-3xl bg-pastelMint-50 border-2 border-pastelMint-300/70 border-b-4 border-b-pastelMint-600/30 p-4 text-center flex flex-col justify-center">
-            <span class="text-2xl mb-1">🌍</span>
-            <div class="text-xl sm:text-2xl font-black text-pastelMint-700">10 Categorías</div>
-            <span class="text-xs sm:text-sm font-semibold text-pastelMint-700/80">Activas y variadas</span>
-          </div>
-
-          <!-- Métrica 3: Ranking Top 25 -->
-          <div class="rounded-3xl bg-pastelPeach-50 border-2 border-pastelPeach-200 border-b-4 border-b-pastelPeach-600/30 p-4 text-center flex flex-col justify-center">
-            <span class="text-2xl mb-1">🏆</span>
-            <div class="text-xl sm:text-2xl font-black text-pastelPeach-700">Top 25 Mundial</div>
-            <span class="text-xs sm:text-sm font-semibold text-pastelPeach-700/80">Clasificación cada 24h</span>
-          </div>
-
-          <!-- Métrica 4: Gratis en Android -->
-          <div class="rounded-3xl bg-pastelSky-50 border-2 border-pastelSky-200 border-b-4 border-b-pastelSky-600/30 p-4 text-center flex flex-col justify-center">
-            <span class="text-2xl mb-1">📱</span>
-            <div class="text-xl sm:text-2xl font-black text-pastelSky-700">Gratis en Android</div>
-            <span class="text-xs sm:text-sm font-semibold text-pastelSky-700/80">Aprende a tu ritmo</span>
-          </div>
-
+    <section aria-label="Impacto y comunidad de jugadores" class="space-y-6">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="laurel-branch" viewBox="0 0 80 146"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE27A"/><stop offset=".55" stop-color="#E8B923"/><stop offset="1" stop-color="#B07D00"/></linearGradient><g id="lf"><path d="M0 0C4-5.2 11-5.2 15 0C11 5.2 4 5.2 0 0Z" fill="url(#lg)" stroke="#9A6B00" stroke-width=".7"/><path d="M1 0L13 0" stroke="#FFF3B0" stroke-width=".7" opacity=".8"/></g></defs><path d="M62 140Q8 90 40 6" fill="none" stroke="#9A6B00" stroke-width="2.6" stroke-linecap="round"/><use href="#lf" transform="translate(57 135) rotate(-186) scale(1.03)"/><use href="#lf" transform="translate(57 135) rotate(-82) scale(1.03)"/><use href="#lf" transform="translate(49 125) rotate(-179) scale(0.99)"/><use href="#lf" transform="translate(49 125) rotate(-75) scale(0.99)"/><use href="#lf" transform="translate(42 115) rotate(-173) scale(0.95)"/><use href="#lf" transform="translate(42 115) rotate(-69) scale(0.95)"/><use href="#lf" transform="translate(36 105) rotate(-166) scale(0.91)"/><use href="#lf" transform="translate(36 105) rotate(-62) scale(0.91)"/><use href="#lf" transform="translate(32 93) rotate(-158) scale(0.87)"/><use href="#lf" transform="translate(32 93) rotate(-54) scale(0.87)"/><use href="#lf" transform="translate(30 82) rotate(-151) scale(0.83)"/><use href="#lf" transform="translate(30 82) rotate(-47) scale(0.83)"/><use href="#lf" transform="translate(28 69) rotate(-145) scale(0.78)"/><use href="#lf" transform="translate(28 69) rotate(-41) scale(0.78)"/><use href="#lf" transform="translate(28 56) rotate(-138) scale(0.74)"/><use href="#lf" transform="translate(28 56) rotate(-34) scale(0.74)"/><use href="#lf" transform="translate(30 43) rotate(-133) scale(0.70)"/><use href="#lf" transform="translate(30 43) rotate(-29) scale(0.70)"/><use href="#lf" transform="translate(33 29) rotate(-128) scale(0.66)"/><use href="#lf" transform="translate(33 29) rotate(-24) scale(0.66)"/><use href="#lf" transform="translate(40 6) rotate(-69) scale(.6)"/></symbol></svg>
+      <div class="flex items-center justify-center gap-3 sm:gap-8">
+        <svg viewBox="0 0 80 146" class="w-14 sm:w-24 h-auto shrink-0" aria-hidden="true"><use href="#laurel-branch"/></svg>
+        <div class="text-center">
+          <div id="stat-descargas" class="text-6xl sm:text-8xl font-black text-indigo-950 tracking-tight leading-none">200+</div>
+          <span class="block mt-2 text-xs sm:text-base font-extrabold uppercase tracking-wider text-pastelLavender-700">Descargas en todo el mundo</span>
+        </div>
+        <svg viewBox="0 0 80 146" class="w-14 sm:w-24 h-auto shrink-0" style="transform:scaleX(-1)" aria-hidden="true"><use href="#laurel-branch"/></svg>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="rounded-3xl bg-pastelMint-50 border-2 border-pastelMint-300/70 border-b-4 border-b-pastelMint-600/30 p-4 text-center">
+          <div class="text-xl sm:text-2xl font-black text-pastelMint-700">10 Categorías</div>
+          <span class="text-xs sm:text-sm font-semibold text-pastelMint-700/80">Activas</span>
+        </div>
+        <div class="rounded-3xl bg-pastelPeach-50 border-2 border-pastelPeach-200 border-b-4 border-b-pastelPeach-600/30 p-4 text-center">
+          <div class="text-xl sm:text-2xl font-black text-pastelPeach-700">Top 25 Mundial</div>
+          <span class="text-xs sm:text-sm font-semibold text-pastelPeach-700/80">Clasificación cada 24h</span>
+        </div>
+        <div class="rounded-3xl bg-pastelSky-50 border-2 border-pastelSky-200 border-b-4 border-b-pastelSky-600/30 p-4 text-center">
+          <div class="text-xl sm:text-2xl font-black text-pastelSky-700">Gratis en Android</div>
+          <span class="text-xs sm:text-sm font-semibold text-pastelSky-700/80">Con anuncios y compras</span>
         </div>
       </div>
     </section>
@@ -456,6 +375,11 @@
               <div id="sim-options" class="space-y-2.5">
                 <!-- Se inyectan por JS -->
               </div>
+
+              <!-- Botón Siguiente (aparece tras responder) -->
+              <button id="sim-next" type="button" class="hidden tactile-btn w-full px-4 py-3 rounded-2xl bg-pastelLavender-500 text-white font-extrabold text-sm border-2 border-pastelLavender-600 border-b-4 border-b-indigo-900">
+                Siguiente
+              </button>
             </div>
 
             <!-- Pantalla Final del Mini-Reto -->
@@ -531,13 +455,13 @@
         <article class="tactile-card rounded-3xl bg-pastelLavender-50 border-2 border-pastelLavender-200 border-b-[6px] border-b-pastelLavender-500/40 p-6 flex flex-col justify-between space-y-4">
           <div class="space-y-3">
             <div class="w-12 h-12 rounded-2xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-500/30 flex items-center justify-center text-2xl shadow-xs">
-              ⚔️
+              <img src="assets/icono.png" alt="" class="w-9 h-9 object-contain rounded-lg" onerror="this.style.display='none'">
             </div>
             <h3 class="text-lg sm:text-xl font-black text-indigo-950 leading-snug">
               Batallas por Categoría (10 Mundos del Saber)
             </h3>
             <p class="text-sm text-indigo-950/80 font-medium leading-relaxed">
-              Elige entre Historia, Geografía, Ciencia, Matemáticas, Tecnología, Deportes, Música, Cine, Bíblica y Cultura. Responde contra el reloj con 3 vidas y encadena rachas para multiplicar tus puntos.
+              Elige entre Historia, Geografía, Ciencia, Matemáticas, Tecnología, Deportes, Música, Cine, Bíblica y Cultura. Responde contra el reloj con 3 vidas y suma +15 XP extra cada 5 aciertos seguidos.
             </p>
           </div>
           <div class="pt-2 flex items-center gap-2 text-xs font-extrabold text-pastelLavender-700">
@@ -550,7 +474,7 @@
         <article class="tactile-card rounded-3xl bg-pastelPeach-50 border-2 border-pastelPeach-200 border-b-[6px] border-b-pastelPeach-600/40 p-6 flex flex-col justify-between space-y-4">
           <div class="space-y-3">
             <div class="w-12 h-12 rounded-2xl bg-white border-2 border-pastelPeach-200 border-b-4 border-b-pastelPeach-600/30 flex items-center justify-center text-2xl shadow-xs">
-              ⚡
+              <img src="assets/capturas/relampago.jpg" alt="" class="w-9 h-9 rounded-lg object-cover object-top" onerror="this.style.display='none'">
             </div>
             <h3 class="text-lg sm:text-xl font-black text-indigo-950 leading-snug">
               Desafío Relámpago Diario
@@ -569,7 +493,7 @@
         <article class="tactile-card rounded-3xl bg-pastelMint-50 border-2 border-pastelMint-300/80 border-b-[6px] border-b-pastelMint-600/40 p-6 flex flex-col justify-between space-y-4">
           <div class="space-y-3">
             <div class="w-12 h-12 rounded-2xl bg-white border-2 border-pastelMint-300 border-b-4 border-b-pastelMint-600/30 flex items-center justify-center text-2xl shadow-xs">
-              💡
+              <img src="assets/capturas/repaso.jpg" alt="" class="w-9 h-9 rounded-lg object-cover object-top" onerror="this.style.display='none'">
             </div>
             <h3 class="text-lg sm:text-xl font-black text-indigo-950 leading-snug">
               Área de Repaso Inteligente
@@ -588,7 +512,7 @@
         <article class="tactile-card rounded-3xl bg-pastelRose-50 border-2 border-pastelRose-200 border-b-[6px] border-b-pastelRose-600/40 p-6 flex flex-col justify-between space-y-4">
           <div class="space-y-3">
             <div class="w-12 h-12 rounded-2xl bg-white border-2 border-pastelRose-200 border-b-4 border-b-pastelRose-600/30 flex items-center justify-center text-2xl shadow-xs">
-              🏆
+              <img src="assets/ranking/icono_podio.png" alt="" class="w-9 h-9 object-contain" onerror="this.style.display='none'">
             </div>
             <h3 class="text-lg sm:text-xl font-black text-indigo-950 leading-snug">
               Ranking Global Top 25
@@ -607,7 +531,7 @@
         <article class="tactile-card rounded-3xl bg-pastelSky-50 border-2 border-pastelSky-200 border-b-[6px] border-b-pastelSky-600/40 p-6 flex flex-col justify-between space-y-4">
           <div class="space-y-3">
             <div class="w-12 h-12 rounded-2xl bg-white border-2 border-pastelSky-200 border-b-4 border-b-pastelSky-600/30 flex items-center justify-center text-2xl shadow-xs">
-              🧠
+              <img src="assets/evolucion/cerebro_legendario.png" alt="" class="w-9 h-9 object-contain" onerror="this.style.display='none'">
             </div>
             <h3 class="text-lg sm:text-xl font-black text-indigo-950 leading-snug">
               Evolución Cerebral
@@ -626,7 +550,7 @@
         <article class="tactile-card rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-[6px] border-b-pastelLavender-500/40 p-6 flex flex-col justify-between space-y-4">
           <div class="space-y-3">
             <div class="w-12 h-12 rounded-2xl bg-pastelLavender-50 border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-500/30 flex items-center justify-center text-2xl shadow-xs">
-              🪐
+              <img src="assets/mascota.png" alt="" class="w-9 h-9 object-contain" onerror="this.style.display='none'">
             </div>
             <h3 class="text-lg sm:text-xl font-black text-indigo-950 leading-snug">
               Curiosidades Interactivas
@@ -669,7 +593,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
         
         <!-- Detalle del Mundo Activo -->
-        <div id="world-detail-card" class="lg:col-span-8 rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-[6px] border-b-pastelLavender-500/40 p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center gap-5 shadow-xs transition-all">
+        <div id="world-detail-card" class="lg:col-span-12 rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-[6px] border-b-pastelLavender-500/40 p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center gap-5 shadow-xs transition-all">
           <div id="world-detail-icon" class="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl bg-pastelLavender-50 border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-500/30 flex items-center justify-center text-4xl shrink-0">
             🏛️
           </div>
@@ -696,25 +620,6 @@
           </div>
         </div>
 
-        <!-- Tarjeta Misteriosa: Nuevas áreas en camino -->
-        <div class="lg:col-span-4 rounded-3xl bg-gradient-to-br from-pastelPeach-50 via-pastelRose-50 to-pastelLavender-50 border-2 border-dashed border-pastelPeach-600/40 border-b-[6px] border-b-pastelPeach-600/30 p-6 flex flex-col justify-between space-y-4">
-          <div class="space-y-2.5">
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/90 border border-pastelPeach-200 text-pastelPeach-700 text-xs font-extrabold">
-              <span>🔒</span>
-              <span>En desarrollo</span>
-            </div>
-            <h3 class="text-xl font-black text-indigo-950">
-              Nuevas áreas en camino...
-            </h3>
-            <p class="text-sm text-indigo-900/80 font-medium leading-relaxed">
-              El universo de QuizBrain sigue expandiéndose. Nuevas temáticas y retos especiales llegarán pronto para quienes ya estén entrenando su mente.
-            </p>
-          </div>
-          <div class="flex items-center gap-2 text-xs font-extrabold text-pastelPeach-700">
-            <span>✨ Mantente atento dentro de la app</span>
-          </div>
-        </div>
-
       </div>
     </section>
 
@@ -735,84 +640,85 @@
       <div id="ranks-strip" class="flex gap-3 overflow-x-auto snap-x pb-4 px-1"></div>
     </section>
 
+    <section id="comodines" class="scroll-mt-20 space-y-8">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <h2 class="text-2xl sm:text-4xl font-black text-indigo-950 tracking-tight">4 comodines para salir de apuros</h2>
+        <p class="text-sm sm:text-base text-indigo-900/75 font-medium">Equipa hasta 2 antes de jugar y úsalos cuando la pregunta se ponga difícil. Se compran con monedas.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-7 max-w-3xl mx-auto">
+        <div class="flex items-center gap-4">
+          <img src="assets/comodines/corte_mistico.png" alt="Corte Místico" loading="lazy" class="w-20 h-20 object-contain shrink-0 drop-shadow-md" onerror="this.style.display='none'">
+          <div>
+            <h3 class="text-lg font-black text-indigo-950">Corte Místico</h3>
+            <p class="text-sm text-indigo-900/80 font-medium leading-snug">Desaparece dos respuestas incorrectas al instante.</p>
+            <span class="text-xs font-extrabold text-pastelPeach-700">150 monedas</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <img src="assets/comodines/eco_temporal.png" alt="Eco Temporal" loading="lazy" class="w-20 h-20 object-contain shrink-0 drop-shadow-md" onerror="this.style.display='none'">
+          <div>
+            <h3 class="text-lg font-black text-indigo-950">Eco Temporal</h3>
+            <p class="text-sm text-indigo-900/80 font-medium leading-snug">Suma +10 segundos al cronómetro.</p>
+            <span class="text-xs font-extrabold text-pastelPeach-700">200 monedas</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <img src="assets/comodines/carta_astral.png" alt="Carta Astral" loading="lazy" class="w-20 h-20 object-contain shrink-0 drop-shadow-md" onerror="this.style.display='none'">
+          <div>
+            <h3 class="text-lg font-black text-indigo-950">Carta Astral</h3>
+            <p class="text-sm text-indigo-900/80 font-medium leading-snug">Anula la pregunta y te lanza una nueva, sin penalización.</p>
+            <span class="text-xs font-extrabold text-pastelPeach-700">300 monedas</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <img src="assets/comodines/tercer_ojo.png" alt="Tercer Ojo" loading="lazy" class="w-20 h-20 object-contain shrink-0 drop-shadow-md" onerror="this.style.display='none'">
+          <div>
+            <h3 class="text-lg font-black text-indigo-950">Tercer Ojo</h3>
+            <p class="text-sm text-indigo-900/80 font-medium leading-snug">Bloquea un error fatal y te da otra oportunidad.</p>
+            <span class="text-xs font-extrabold text-pastelPeach-700">450 monedas</span>
+          </div>
+        </div>
+      </div>
+      <p class="text-center text-xs font-semibold text-indigo-900/50">El Corte Místico y el Tercer Ojo no se combinan en la misma pregunta.</p>
+    </section>
+
+    <section id="podio" class="scroll-mt-20 space-y-6">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <h2 class="text-2xl sm:text-4xl font-black text-indigo-950 tracking-tight">Sube al podio mundial</h2>
+        <p class="text-sm sm:text-base text-indigo-900/75 font-medium">Los 3 primeros del Ranking Global ocupan el podio con su avatar y su marco. Del 4.º al 25.º aparecen en la lista. Se ordena por XP total y se actualiza cada 24 horas.</p>
+      </div>
+      <div class="flex items-end justify-center gap-2 sm:gap-6 max-w-xl mx-auto">
+        <div class="text-center w-[30%]">
+          <img src="assets/ranking/fondo_plata.png" alt="Segundo puesto" loading="lazy" class="w-full h-auto object-contain drop-shadow-lg" onerror="this.style.display='none'">
+          <span class="block mt-1 text-sm font-black text-slate-600">2.º</span>
+        </div>
+        <div class="text-center w-[38%]">
+          <img src="assets/ranking/fondo_oro.png" alt="Primer puesto" loading="lazy" class="w-full h-auto object-contain drop-shadow-xl" onerror="this.style.display='none'">
+          <span class="block mt-1 text-base font-black text-amber-600">1.º</span>
+        </div>
+        <div class="text-center w-[30%]">
+          <img src="assets/ranking/fondo_bronce.png" alt="Tercer puesto" loading="lazy" class="w-full h-auto object-contain drop-shadow-lg" onerror="this.style.display='none'">
+          <span class="block mt-1 text-sm font-black text-orange-600">3.º</span>
+        </div>
+      </div>
+    </section>
+
     <section id="proximamente" class="space-y-4">
       <h2 class="text-center text-lg sm:text-2xl font-black text-indigo-950">Próximamente: 10 categorías más</h2>
       <div id="soon-grid" class="grid grid-cols-2 sm:grid-cols-5 gap-2"></div>
     </section>
 
-    <!-- =================================================================== -->
-    <!-- 7. SECCIÓN DE MISTERIO ("Y muchas sorpresas dentro...")              -->
-    <!-- =================================================================== -->
-    <section aria-label="Sorpresas ocultas en QuizBrain">
-      <div class="relative rounded-3xl bg-gradient-to-br from-pastelLavender-100 via-pastelSky-50 to-pastelPeach-50 border-2 border-pastelLavender-200 border-b-[8px] border-b-pastelLavender-500/40 p-6 sm:p-10 overflow-hidden shadow-sm">
-        
-        <!-- Decoración sutil de fondo -->
-        <div class="absolute -right-8 -bottom-8 text-8xl sm:text-9xl opacity-15 pointer-events-none select-none">
-          🎁
-        </div>
-
-        <div class="relative z-10 max-w-3xl mx-auto text-center space-y-5">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border-2 border-pastelLavender-200 text-pastelLavender-700 text-xs font-extrabold uppercase tracking-wider shadow-xs">
-            <span>🤫</span>
-            <span>Sin spoilers</span>
-          </div>
-
-          <h2 class="text-2xl sm:text-4xl font-black text-indigo-950 tracking-tight">
-            Y muchas sorpresas dentro...
-          </h2>
-
-          <p class="text-sm sm:text-base text-indigo-950/80 font-medium leading-relaxed max-w-2xl mx-auto">
-            No queremos arruinarte la emoción de abrir el juego por primera vez. Al instalar QuizBrain descubrirás secretos diseñados para premiar tu curiosidad cada día:
-          </p>
-
-          <!-- Píldoras de misterio sin spoilers -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left max-w-2xl mx-auto pt-1">
-            <div class="rounded-2xl bg-white/90 border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-3.5 flex items-center gap-3">
-              <span class="text-2xl shrink-0">🧩</span>
-              <div>
-                <h3 class="text-sm font-black text-indigo-950">Coleccionables Secretos</h3>
-                <p class="text-xs text-indigo-900/75 font-medium">Desbloqueables ocultos al alcanzar hitos especiales.</p>
-              </div>
-            </div>
-
-            <div class="rounded-2xl bg-white/90 border-2 border-pastelPeach-200 border-b-4 border-b-pastelPeach-200 p-3.5 flex items-center gap-3">
-              <span class="text-2xl shrink-0">🎉</span>
-              <div>
-                <h3 class="text-sm font-black text-indigo-950">Eventos por Temporada</h3>
-                <p class="text-xs text-indigo-900/75 font-medium">Ambientaciones y desafíos temáticos por tiempo limitado.</p>
-              </div>
-            </div>
-
-            <div class="rounded-2xl bg-white/90 border-2 border-pastelSky-200 border-b-4 border-b-pastelSky-200 p-3.5 flex items-center gap-3">
-              <span class="text-2xl shrink-0">🛡️</span>
-              <div>
-                <h3 class="text-sm font-black text-indigo-950">Ayudas Estratégicas en Partida</h3>
-                <p class="text-xs text-indigo-900/75 font-medium">Herramientas tácticas para salir de apuros en preguntas difíciles.</p>
-              </div>
-            </div>
-
-            <div class="rounded-2xl bg-white/90 border-2 border-pastelMint-300 border-b-4 border-b-pastelMint-300 p-3.5 flex items-center gap-3">
-              <span class="text-2xl shrink-0">🎁</span>
-              <div>
-                <h3 class="text-sm font-black text-indigo-950">Regalos Diarios al Entrar</h3>
-                <p class="text-xs text-indigo-900/75 font-medium">Recompensas sorpresa cada vez que regresas a entrenar.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="pt-3">
-            <a 
-              data-play-link 
-              target="_blank" 
-              rel="noopener noreferrer"
-              class="tactile-btn inline-flex items-center justify-center gap-3 px-8 py-4 rounded-3xl bg-pastelMint-600 hover:bg-pastelMint-700 text-white font-extrabold text-base sm:text-lg border-2 border-pastelMint-700 border-b-[6px] border-b-emerald-950 shadow-md"
-            >
-              <span>Descúbrelo gratis en Google Play</span>
-              <span>🚀</span>
-            </a>
-          </div>
-        </div>
-      </div>
+    <section aria-label="Descargar QuizBrain" class="text-center space-y-4">
+      <h2 class="text-2xl sm:text-4xl font-black text-indigo-950 tracking-tight">Empieza a entrenar tu mente</h2>
+      <a
+        data-play-link
+        target="_blank"
+        rel="noopener noreferrer"
+        class="tactile-btn inline-flex items-center justify-center gap-3 px-8 py-4 rounded-3xl bg-pastelMint-600 hover:bg-pastelMint-700 text-white font-extrabold text-base sm:text-lg border-2 border-pastelMint-700 border-b-[6px] border-b-emerald-950 shadow-md"
+      >
+        Descárgalo gratis en Google Play
+      </a>
+      <p class="text-xs font-semibold text-indigo-900/50">Incluye anuncios y compras dentro de la app.</p>
     </section>
 
     <!-- =================================================================== -->
@@ -1175,19 +1081,19 @@
       {
         category: "🌍 Geografía",
         question: "¿Cuál es el río más caudaloso del mundo?",
-        options: ["Río Nilo", "Río Amazonas", "Río Yangtsé"],
+        options: ["Río Nilo", "Río Amazonas", "Río Yangtsé", "Río Misisipi"],
         correctIndex: 1
       },
       {
         category: "🔬 Ciencia",
         question: "¿Qué planeta del Sistema Solar tiene la mayor cantidad de lunas conocidas?",
-        options: ["Júpiter", "Urano", "Saturno"],
+        options: ["Júpiter", "Urano", "Saturno", "Neptuno"],
         correctIndex: 2
       },
       {
         category: "🏛️ Historia",
         question: "¿En qué ciudad antigua se encontraba la famosa biblioteca fundada por los Ptolomeos?",
-        options: ["Alejandría", "Atenas", "Babilonia"],
+        options: ["Alejandría", "Atenas", "Babilonia", "Roma"],
         correctIndex: 0
       }
     ];
@@ -1260,6 +1166,8 @@
 
       const feedbackEl = document.getElementById('sim-feedback');
       feedbackEl.classList.add('hidden');
+      const nextBtn = document.getElementById('sim-next');
+      if (nextBtn) nextBtn.classList.add('hidden');
 
       const timerBar = document.getElementById('sim-timer-bar');
       timerBar.style.width = '100%';
@@ -1267,15 +1175,11 @@
       const optionsContainer = document.getElementById('sim-options');
       optionsContainer.innerHTML = '';
 
-      const letters = ['A', 'B', 'C'];
       q.options.forEach((opt, idx) => {
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'tactile-btn w-full text-left px-4 py-3.5 rounded-2xl bg-white hover:bg-pastelLavender-50 border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-500/30 font-bold text-sm text-indigo-950 flex items-center gap-3 shadow-2xs';
-        btn.innerHTML = `
-          <span class="w-7 h-7 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 font-black text-xs flex items-center justify-center shrink-0">${letters[idx]}</span>
-          <span>${opt}</span>
-        `;
+        btn.className = 'tactile-btn w-full text-center justify-center px-4 py-3 rounded-2xl bg-white hover:bg-pastelLavender-50 border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-500/30 font-bold text-sm text-indigo-950 flex items-center gap-3 shadow-2xs';
+        btn.innerHTML = `<span>${opt}</span>`;
         btn.addEventListener('click', () => handleSimAnswer(idx, btn));
         optionsContainer.appendChild(btn);
       });
@@ -1301,7 +1205,7 @@
         buttons[q.correctIndex].classList.add('bg-pastelMint-100', 'border-pastelMint-600', 'text-pastelMint-700');
       }
       showSimFeedback(false, "⏱️ ¡Tiempo agotado! En la app iría a tu Área de Repaso.");
-      setTimeout(advanceSimStep, 1450);
+      showSimNext();
     }
 
     function handleSimAnswer(selectedIdx, btnElement) {
@@ -1338,7 +1242,7 @@
         showSimFeedback(false, "💡 Guardada para tu Área de Repaso Inteligente.");
       }
 
-      setTimeout(advanceSimStep, 1350);
+      showSimNext();
     }
 
     function showSimFeedback(isSuccess, message) {
@@ -1350,6 +1254,18 @@
       } else {
         feedbackEl.classList.add('bg-pastelRose-100', 'text-pastelRose-700');
       }
+    }
+
+    function showSimNext() {
+      const nextBtn = document.getElementById('sim-next');
+      if (!nextBtn) return;
+      const isLast = simState.currentIndex >= SIM_QUESTIONS.length - 1;
+      nextBtn.textContent = isLast ? 'Ver resultado' : 'Siguiente';
+      nextBtn.classList.remove('hidden');
+      nextBtn.onclick = () => {
+        nextBtn.classList.add('hidden');
+        advanceSimStep();
+      };
     }
 
     function advanceSimStep() {
@@ -1492,6 +1408,7 @@ const FAQ = [
   ['¿Necesito crear una cuenta?', 'No para empezar a jugar. Con Google o correo guardas tu progreso en la nube. El Desafío Relámpago sí requiere cuenta.'],
   ['¿Cómo funciona el Área de Repaso?', 'Cada pregunta que fallas se guarda. Luego las repasas, y si limpias todos tus errores recibes 25 monedas.'],
   ['¿Cada cuánto se actualiza el Ranking Global?', 'Cada 24 horas. Muestra el Top 25.'],
+  ['¿Hay regalos diarios?', 'Sí. Cada día puedes reclamar un regalo de 50 monedas, y cada semana 1 diamante.'],
   ['¿Necesito internet?', 'Para el ranking, el Desafío Relámpago y guardar tu progreso en la nube sí necesitas conexión.']
 ];
 
