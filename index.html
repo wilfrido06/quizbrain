@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#FAF9F6">
   <title>QuizBrain | Desarrollado para mentes curiosas. Aprende jugando.</title>
   <meta name="description" content="Descarga QuizBrain en Android. Pon a prueba tu agilidad mental con 10 categorías, desafíos relámpago diarios, ranking mundial Top 25 y curiosidades interactivas.">
   
@@ -14,8 +15,10 @@
   <meta property="og:description" content="Trivia y agilidad mental en Android: 10 categorías, Desafío Relámpago, Área de Repaso y Ranking Global Top 25.">
   <meta property="og:url" content="https://wilfrido06.github.io/quizbrain/">
   <meta property="og:image" content="https://wilfrido06.github.io/quizbrain/assets/mascota.png">
-  <meta property="og:image:alt" content="Mascota de QuizBrain, un cerebro sonriente">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="QuizBrain: Desarrollado para mentes curiosas. Aprende jugando.">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="QuizBrain | Aprende jugando">
   <meta name="twitter:description" content="Trivia y agilidad mental en Android. Descárgalo gratis en Google Play.">
   <meta name="twitter:image" content="https://wilfrido06.github.io/quizbrain/assets/mascota.png">
@@ -175,7 +178,7 @@
           <!-- Lema Oficial del Juego (Protagonista limpio sin logo duplicado) -->
           <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-black text-indigo-950 leading-[1.08] tracking-tight">
             Desarrollado para mentes curiosas. 
-            <span class="block mt-1.5 pb-2 leading-[1.2] text-transparent bg-clip-text bg-gradient-to-r from-pastelLavender-600 via-pastelSky-600 to-pastelMint-600"></span>
+            <span class="block mt-1.5 pb-2 leading-[1.2] text-transparent bg-clip-text bg-gradient-to-r from-pastelLavender-600 via-pastelSky-600 to-pastelMint-600">
               Aprende jugando.
             </span>
           </h1>
@@ -737,31 +740,61 @@
       <div class="space-y-3" id="faq-container">
         <details class="group rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-5 open:bg-pastelLavender-50/40 transition-colors">
           <summary class="flex items-center justify-between gap-3 font-extrabold text-indigo-950 text-base cursor-pointer list-none">
-            <span>¿QuizBrain es gratis para jugar en Android?</span>
+            <span>¿QuizBrain es gratis?</span>
             <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
           </summary>
           <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">
-            ¡Sí! Puedes descargar QuizBrain gratis desde Google Play y disfrutar de las 10 categorías, el Desafío Relámpago Diario, el Área de Repaso Inteligente, las curiosidades interactivas y el Ranking Mundial Top 25 sin pagar nada.
+            Sí. Se descarga gratis desde Google Play y puedes jugar las 10 categorías sin pagar. Incluye anuncios y compras dentro de la app.
           </p>
         </details>
 
         <details class="group rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-5 open:bg-pastelLavender-50/40 transition-colors">
           <summary class="flex items-center justify-between gap-3 font-extrabold text-indigo-950 text-base cursor-pointer list-none">
-            <span>¿Cómo funciona el Área de Repaso Inteligente?</span>
+            <span>¿Necesito crear una cuenta?</span>
             <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
           </summary>
           <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">
-            Cada vez que fallas una pregunta en batalla, la app la guarda automáticamente en tu zona de repaso. Luego puedes volver a practicarla sin presión de tiempo para memorizar la respuesta correcta y recuperar monedas.
+            No para empezar a jugar. Con Google o correo guardas tu progreso en la nube. El Desafío Relámpago sí requiere cuenta.
           </p>
         </details>
 
         <details class="group rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-5 open:bg-pastelLavender-50/40 transition-colors">
           <summary class="flex items-center justify-between gap-3 font-extrabold text-indigo-950 text-base cursor-pointer list-none">
-            <span>¿Cada cuánto se reinicia el Ranking Mundial Top 25?</span>
+            <span>¿Cómo funciona el Área de Repaso?</span>
             <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
           </summary>
           <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">
-            La tabla global se actualiza en ciclos de 24 horas compitiendo por puntos de experiencia (XP), permitiendo que cualquier jugador constante pueda escalar posiciones todos los días.
+            Cada pregunta que fallas se guarda. Luego las repasas, y si limpias todos tus errores recibes 25 monedas.
+          </p>
+        </details>
+
+        <details class="group rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-5 open:bg-pastelLavender-50/40 transition-colors">
+          <summary class="flex items-center justify-between gap-3 font-extrabold text-indigo-950 text-base cursor-pointer list-none">
+            <span>¿Cada cuánto se actualiza el Ranking Global?</span>
+            <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">
+            Cada 24 horas. Muestra el Top 25.
+          </p>
+        </details>
+
+        <details class="group rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-5 open:bg-pastelLavender-50/40 transition-colors">
+          <summary class="flex items-center justify-between gap-3 font-extrabold text-indigo-950 text-base cursor-pointer list-none">
+            <span>¿Hay regalos diarios?</span>
+            <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">
+            Sí. Cada día puedes reclamar un regalo de 50 monedas, y cada semana 1 diamante.
+          </p>
+        </details>
+
+        <details class="group rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-5 open:bg-pastelLavender-50/40 transition-colors">
+          <summary class="flex items-center justify-between gap-3 font-extrabold text-indigo-950 text-base cursor-pointer list-none">
+            <span>¿Necesito internet?</span>
+            <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">
+            Para el ranking, el Desafío Relámpago y guardar tu progreso en la nube sí necesitas conexión.
           </p>
         </details>
       </div>
@@ -1029,9 +1062,6 @@
       const descargasEl = document.getElementById('stat-descargas');
       if (descargasEl) descargasEl.textContent = SITE_CONFIG.descargas;
 
-      const heroPillEl = document.getElementById('hero-downloads-pill');
-      if (heroPillEl) heroPillEl.textContent = `${SITE_CONFIG.descargas} descargas`;
-
       // Enlaces hacia Google Play
       document.querySelectorAll('[data-play-link]').forEach(link => {
         link.href = SITE_CONFIG.playStoreUrl;
@@ -1065,12 +1095,8 @@
     function syncFloatingIcon() {
       const source = document.getElementById('header-icon-container');
       const target = document.getElementById('floating-icon-container');
-      const heroMiniTarget = document.getElementById('hero-mini-icon');
       if (source && target) {
         target.innerHTML = source.innerHTML;
-      }
-      if (source && heroMiniTarget) {
-        heroMiniTarget.innerHTML = source.innerHTML;
       }
     }
 
@@ -1403,14 +1429,6 @@ const SHOTS = [
 ];
 const RANKS = [['Novato','novato','25 mil'],['Aprendiz','aprendiz','75 mil'],['Ágil','agil','200 mil'],['Brillante','brillante','350 mil'],['Maestro','maestro','650 mil'],['Sabio','sabio','1,5 M'],['Legendario','legendario','3 M']];
 const SOON = ['Idiomas','Mitología','Mundo Animal','Arte','Literatura','Gastronomía','Videojuegos','Cultura Pop','Acertijos','Astronomía'];
-const FAQ = [
-  ['¿QuizBrain es gratis?', 'Sí. Se descarga gratis desde Google Play y puedes jugar las 10 categorías sin pagar. Incluye anuncios y compras dentro de la app.'],
-  ['¿Necesito crear una cuenta?', 'No para empezar a jugar. Con Google o correo guardas tu progreso en la nube. El Desafío Relámpago sí requiere cuenta.'],
-  ['¿Cómo funciona el Área de Repaso?', 'Cada pregunta que fallas se guarda. Luego las repasas, y si limpias todos tus errores recibes 25 monedas.'],
-  ['¿Cada cuánto se actualiza el Ranking Global?', 'Cada 24 horas. Muestra el Top 25.'],
-  ['¿Hay regalos diarios?', 'Sí. Cada día puedes reclamar un regalo de 50 monedas, y cada semana 1 diamante.'],
-  ['¿Necesito internet?', 'Para el ranking, el Desafío Relámpago y guardar tu progreso en la nube sí necesitas conexión.']
-];
 
 function renderShots() {
   const el = document.getElementById('shots-strip');
@@ -1440,19 +1458,6 @@ function renderSoon() {
   el.innerHTML = SOON.map(n => `<div class="rounded-2xl bg-white border-2 border-pastelLavender-100 px-3 py-2 text-center text-xs font-extrabold text-indigo-900/60">${n}</div>`).join('');
 }
 
-function renderFaq() {
-  const el = document.getElementById('faq-container');
-  if (!el) return;
-  el.innerHTML = FAQ.map(([q, a]) => `
-    <details class="group rounded-3xl bg-white border-2 border-pastelLavender-200 border-b-4 border-b-pastelLavender-200 p-5 open:bg-pastelLavender-50/40 transition-colors">
-      <summary class="flex items-center justify-between gap-3 font-extrabold text-indigo-950 text-base cursor-pointer list-none">
-        <span>${q}</span>
-        <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
-      </summary>
-      <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">${a}</p>
-    </details>`).join('');
-}
-
     // -----------------------------------------------------------------------
     // ARRANQUE AL CARGAR LA PÁGINA
     // -----------------------------------------------------------------------
@@ -1466,7 +1471,6 @@ function renderFaq() {
       renderShots();
       renderRanks();
       renderSoon();
-      renderFaq();
     });
   </script>
 </body>
