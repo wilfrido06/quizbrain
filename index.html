@@ -247,20 +247,22 @@
               </div>
 
               <!-- Insignia flotante superior izquierda: Monedas -->
-              <div class="animate-float-delayed absolute -top-4 -left-3 sm:-left-5 px-3.5 py-2 rounded-2xl bg-pastelPeach-50 border-2 border-pastelPeach-200 border-b-4 border-b-pastelPeach-600/40 shadow-md flex items-center gap-2">
-                <span class="text-xl leading-none">🪙</span>
-                <div class="text-left leading-tight">
+              <div class="animate-float-delayed absolute -top-4 -left-3 sm:-left-5 px-3.5 py-2 rounded-2xl bg-pastelPeach-50 border-2 border-pastelPeach-200 border-b-4 border-b-pastelPeach-600/40 shadow-md flex items-center gap-2 overflow-hidden">
+                <img src="assets/recursos/neurocoins.png" alt="" aria-hidden="true" class="absolute -right-3 top-1/2 -translate-y-1/2 w-20 h-20 object-contain opacity-20 pointer-events-none" onerror="this.style.display='none'">
+                <img src="assets/recursos/neurocoins.png" alt="" class="relative w-6 h-6 object-contain" onerror="this.style.display='none'">
+                <div class="relative text-left leading-tight">
                   <span class="block text-[10px] font-bold uppercase tracking-wider text-pastelPeach-700/70">Recompensa</span>
-                  <span class="block text-xs sm:text-sm font-black text-pastelPeach-700">Hasta +100 Monedas</span>
+                  <span class="block text-xs sm:text-sm font-black text-pastelPeach-700 whitespace-nowrap">Hasta +100 NeuroCoins</span>
                 </div>
               </div>
 
               <!-- Insignia flotante inferior derecha: Diamantes -->
-              <div class="animate-float-slow absolute -bottom-4 -right-3 sm:-right-5 px-3.5 py-2 rounded-2xl bg-pastelSky-50 border-2 border-pastelSky-200 border-b-4 border-b-pastelSky-600/40 shadow-md flex items-center gap-2">
-                <span class="text-xl leading-none">💎</span>
-                <div class="text-left leading-tight">
+              <div class="animate-float-slow absolute -bottom-4 -right-3 sm:-right-5 px-3.5 py-2 rounded-2xl bg-pastelSky-50 border-2 border-pastelSky-200 border-b-4 border-b-pastelSky-600/40 shadow-md flex items-center gap-2 overflow-hidden">
+                <img src="assets/recursos/cristales.png" alt="" aria-hidden="true" class="absolute -right-3 top-1/2 -translate-y-1/2 w-20 h-20 object-contain opacity-20 pointer-events-none" onerror="this.style.display='none'">
+                <img src="assets/recursos/cristales.png" alt="" class="relative w-6 h-6 object-contain" onerror="this.style.display='none'">
+                <div class="relative text-left leading-tight">
                   <span class="block text-[10px] font-bold uppercase tracking-wider text-pastelSky-700/70">Regalo semanal</span>
-                  <span class="block text-xs sm:text-sm font-black text-pastelSky-700">1 Diamante</span>
+                  <span class="block text-xs sm:text-sm font-black text-pastelSky-700">1 Cristal</span>
                 </div>
               </div>
 
@@ -348,7 +350,7 @@
 
                 <!-- Cápsula de Monedas -->
                 <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl bg-pastelPeach-50 border-2 border-pastelPeach-200 border-b-4 border-b-pastelPeach-600/30">
-                  <span class="text-sm">🪙</span>
+                  <img src="assets/recursos/neurocoins.png" alt="" class="w-5 h-5 object-contain" onerror="this.style.display='none'">
                   <span id="sim-coins" class="text-xs font-black text-pastelPeach-700">120</span>
                 </div>
               </div>
@@ -406,7 +408,7 @@
                 <div class="h-7 w-0.5 bg-pastelMint-300/60"></div>
                 <div>
                   <span class="block text-[10px] font-bold uppercase text-pastelPeach-700/70">Botín Total</span>
-                  <span id="sim-final-coins" class="text-lg font-black text-pastelPeach-700">🪙 195</span>
+                  <span id="sim-final-coins" class="inline-flex items-center gap-1 text-lg font-black text-pastelPeach-700"><img src="assets/recursos/neurocoins.png" alt="" class="w-5 h-5 object-contain"> 195</span>
                 </div>
               </div>
 
@@ -483,12 +485,12 @@
               Desafío Relámpago Diario
             </h3>
             <p class="text-sm text-indigo-950/80 font-medium leading-relaxed">
-              5 preguntas rápidas con solo 10 segundos por respuesta. Sirve para poner a prueba tu agilidad mental cada día y ganar monedas y diamantes extra en menos de un minuto.
+              5 preguntas rápidas con solo 10 segundos por respuesta. Sirve para poner a prueba tu agilidad mental cada día y ganar NeuroCoins y Cristales extra en menos de un minuto.
             </p>
           </div>
           <div class="pt-2 flex items-center gap-2 text-xs font-extrabold text-pastelPeach-700">
             <span class="px-2.5 py-1 rounded-xl bg-white/80 border border-pastelPeach-200">⏱️ 10s por pregunta</span>
-            <span class="px-2.5 py-1 rounded-xl bg-white/80 border border-pastelPeach-200">💎 Botín diario</span>
+            <span class="px-2.5 py-1 rounded-xl bg-white/80 border border-pastelPeach-200 inline-flex items-center gap-1"><img src="assets/recursos/cristales.png" alt="" class="w-4 h-4 object-contain" onerror="this.style.display='none'"> Botín diario</span>
           </div>
         </article>
 
@@ -502,12 +504,12 @@
               Área de Repaso Inteligente
             </h3>
             <p class="text-sm text-indigo-950/80 font-medium leading-relaxed">
-              Si fallas una pregunta, el juego la guarda automáticamente para que vuelvas a intentarla, entiendas la respuesta correcta y conviertas tus errores en monedas de recompensa.
+              Si fallas una pregunta, el juego la guarda automáticamente para que vuelvas a intentarla, entiendas la respuesta correcta y conviertas tus errores en NeuroCoins de recompensa.
             </p>
           </div>
-          <div class="pt-2 flex items-center gap-2 text-xs font-extrabold text-pastelMint-700">
-            <span class="px-2.5 py-1 rounded-xl bg-white/80 border border-pastelMint-300">📚 Sin frustración</span>
-            <span class="px-2.5 py-1 rounded-xl bg-white/80 border border-pastelMint-300">🪙 Recupera monedas</span>
+          <div class="pt-2 flex flex-wrap items-center gap-x-2 gap-y-2 text-xs font-extrabold text-pastelMint-700">
+            <span class="px-2.5 py-1 rounded-xl bg-white/80 border border-pastelMint-300 whitespace-nowrap">📚 Sin frustración</span>
+            <span class="px-2.5 py-1 rounded-xl bg-white/80 border border-pastelMint-300 inline-flex items-center gap-1 whitespace-nowrap"><img src="assets/recursos/neurocoins.png" alt="" class="w-4 h-4 object-contain shrink-0" onerror="this.style.display='none'"> NeuroCoins</span>
           </div>
         </article>
 
@@ -626,6 +628,85 @@
       </div>
     </section>
 
+        <!-- =================================================================== -->
+    <!-- RECURSOS DEL JUEGO: NeuroCoins y Cristales                          -->
+    <!-- =================================================================== -->
+    <section id="recursos" class="scroll-mt-20 space-y-8">
+      <div class="text-center max-w-2xl mx-auto space-y-2.5">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-pastelPeach-100 border border-pastelPeach-200 text-pastelPeach-700 text-xs font-extrabold uppercase tracking-wider">
+          Tu Economía
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-black text-indigo-950 tracking-tight">
+          Los recursos del juego
+        </h2>
+        <p class="text-sm sm:text-base text-indigo-900/75 font-medium">
+          Dos recursos que se ganan jugando: así se consiguen y en qué se gastan.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+        <!-- NeuroCoins -->
+        <article class="tactile-card relative overflow-hidden [&>*]:relative rounded-3xl bg-pastelPeach-50 border-2 border-pastelPeach-200 border-b-[6px] border-b-pastelPeach-600/40 p-6 space-y-5">
+          <img src="assets/recursos/neurocoins.png" alt="" aria-hidden="true" class="!absolute -right-10 -bottom-10 w-64 h-64 object-contain opacity-10 pointer-events-none" onerror="this.style.display='none'">
+          <div class="flex items-center gap-4">
+            <img src="assets/recursos/neurocoins.png" alt="NeuroCoins" loading="lazy" class="w-24 h-24 object-contain shrink-0 drop-shadow-md" onerror="this.style.display='none'">
+            <h3 class="text-2xl font-black text-indigo-950 leading-tight">NeuroCoins</h3>
+          </div>
+
+          <div class="space-y-2">
+            <span class="inline-block px-2.5 py-1 rounded-xl bg-white/80 border border-pastelPeach-200 text-xs font-extrabold text-pastelPeach-700">Cómo se obtienen</span>
+            <ul class="space-y-1.5 text-sm text-indigo-950/80 font-medium leading-snug">
+              <li>• 1 por cada respuesta correcta en partida.</li>
+              <li>• Regalo diario de 50, que puedes duplicar viendo un anuncio.</li>
+              <li>• Premios del Desafío Relámpago: de 30 a 100.</li>
+              <li>• +25 al limpiar todos tus errores en el Área de Repaso.</li>
+              <li>• +35 la primera vez que dominas una categoría.</li>
+              <li>• Al subir de rango cerebral y en los Hitos de cada 100 niveles.</li>
+              <li>• Por seguirnos en redes: 75 por cada una, solo una vez.</li>
+            </ul>
+          </div>
+
+          <div class="space-y-2">
+            <span class="inline-block px-2.5 py-1 rounded-xl bg-white/80 border border-pastelPeach-200 text-xs font-extrabold text-pastelPeach-700">Para qué sirven</span>
+            <ul class="space-y-1.5 text-sm text-indigo-950/80 font-medium leading-snug">
+              <li>• Comprar comodines, de 150 a <span class="whitespace-nowrap">450 NeuroCoins</span>.</li>
+              <li>• Desbloquear avatares: de 200 (comunes) a 6.500 (legendarios).</li>
+              <li>• Reintentar el Desafío Relámpago por 50.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Cristales -->
+        <article class="tactile-card relative overflow-hidden [&>*]:relative rounded-3xl bg-pastelSky-50 border-2 border-pastelSky-200 border-b-[6px] border-b-pastelSky-600/40 p-6 space-y-5">
+          <img src="assets/recursos/cristales.png" alt="" aria-hidden="true" class="!absolute -right-10 -bottom-10 w-64 h-64 object-contain opacity-10 pointer-events-none" onerror="this.style.display='none'">
+          <div class="flex items-center gap-4">
+            <img src="assets/recursos/cristales.png" alt="Cristales" loading="lazy" class="w-24 h-24 object-contain shrink-0 drop-shadow-md" onerror="this.style.display='none'">
+            <h3 class="text-2xl font-black text-indigo-950 leading-tight">Cristales</h3>
+          </div>
+
+          <div class="space-y-2">
+            <span class="inline-block px-2.5 py-1 rounded-xl bg-white/80 border border-pastelSky-200 text-xs font-extrabold text-pastelSky-700">Cómo se obtienen</span>
+            <ul class="space-y-1.5 text-sm text-indigo-950/80 font-medium leading-snug">
+              <li>• 1 cada 2 partidas terminadas, que puedes duplicar con un anuncio.</li>
+              <li>• Regalo semanal de 1, también duplicable con anuncio.</li>
+              <li>• +3 si completas el Desafío Relámpago con 5 de 5.</li>
+            </ul>
+          </div>
+
+          <div class="space-y-2">
+            <span class="inline-block px-2.5 py-1 rounded-xl bg-white/80 border border-pastelSky-200 text-xs font-extrabold text-pastelSky-700">Para qué sirven</span>
+            <ul class="space-y-1.5 text-sm text-indigo-950/80 font-medium leading-snug">
+              <li>• Marcos de prestigio para tu avatar, de 25 a 500 Cristales.</li>
+              <li>• Bóveda de las Maravillas: 30 tarjetas coleccionables, de 150 a 600 Cristales el sobre.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+      <p class="text-center text-xs font-semibold text-indigo-900/50">También puedes conseguir más <span class="whitespace-nowrap">NeuroCoins</span> y Cristales en la Tienda (compras dentro de la app).</p>
+    </section>
+
     <section id="capturas" class="scroll-mt-20 space-y-5">
       <div class="text-center max-w-2xl mx-auto space-y-2">
         <h2 class="text-2xl sm:text-4xl font-black text-indigo-950 tracking-tight">Así se ve por dentro</h2>
@@ -646,7 +727,7 @@
     <section id="comodines" class="scroll-mt-20 space-y-8">
       <div class="text-center max-w-2xl mx-auto space-y-2">
         <h2 class="text-2xl sm:text-4xl font-black text-indigo-950 tracking-tight">4 comodines para salir de apuros</h2>
-        <p class="text-sm sm:text-base text-indigo-900/75 font-medium">Equipa hasta 2 antes de jugar y úsalos cuando la pregunta se ponga difícil. Se compran con monedas.</p>
+        <p class="text-sm sm:text-base text-indigo-900/75 font-medium">Equipa hasta 2 antes de jugar y úsalos cuando la pregunta se ponga difícil. Se compran con <span class="whitespace-nowrap">NeuroCoins</span>.</p>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-7 max-w-3xl mx-auto">
         <div class="flex items-center gap-4">
@@ -654,7 +735,7 @@
           <div>
             <h3 class="text-lg font-black text-indigo-950">Corte Místico</h3>
             <p class="text-sm text-indigo-900/80 font-medium leading-snug">Desaparece dos respuestas incorrectas al instante.</p>
-            <span class="text-xs font-extrabold text-pastelPeach-700">150 monedas</span>
+            <span class="text-xs font-extrabold text-pastelPeach-700 whitespace-nowrap">150 NeuroCoins</span>
           </div>
         </div>
         <div class="flex items-center gap-4">
@@ -662,7 +743,7 @@
           <div>
             <h3 class="text-lg font-black text-indigo-950">Eco Temporal</h3>
             <p class="text-sm text-indigo-900/80 font-medium leading-snug">Suma +10 segundos al cronómetro.</p>
-            <span class="text-xs font-extrabold text-pastelPeach-700">200 monedas</span>
+            <span class="text-xs font-extrabold text-pastelPeach-700 whitespace-nowrap">200 NeuroCoins</span>
           </div>
         </div>
         <div class="flex items-center gap-4">
@@ -670,7 +751,7 @@
           <div>
             <h3 class="text-lg font-black text-indigo-950">Carta Astral</h3>
             <p class="text-sm text-indigo-900/80 font-medium leading-snug">Anula la pregunta y te lanza una nueva, sin penalización.</p>
-            <span class="text-xs font-extrabold text-pastelPeach-700">300 monedas</span>
+            <<span class="text-xs font-extrabold text-pastelPeach-700 whitespace-nowrap">300 NeuroCoins</span>
           </div>
         </div>
         <div class="flex items-center gap-4">
@@ -678,7 +759,7 @@
           <div>
             <h3 class="text-lg font-black text-indigo-950">Tercer Ojo</h3>
             <p class="text-sm text-indigo-900/80 font-medium leading-snug">Bloquea un error fatal y te da otra oportunidad.</p>
-            <span class="text-xs font-extrabold text-pastelPeach-700">450 monedas</span>
+            <span class="text-xs font-extrabold text-pastelPeach-700 whitespace-nowrap">450 NeuroCoins</span>
           </div>
         </div>
       </div>
@@ -764,7 +845,7 @@
             <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
           </summary>
           <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">
-            Cada pregunta que fallas se guarda. Luego las repasas, y si limpias todos tus errores recibes 25 monedas.
+            Cada pregunta que fallas se guarda. Luego las repasas, y si limpias todos tus errores recibes <span class="whitespace-nowrap">25 NeuroCoins</span>.
           </p>
         </details>
 
@@ -784,7 +865,7 @@
             <span class="w-8 h-8 rounded-xl bg-pastelLavender-100 text-pastelLavender-700 flex items-center justify-center font-black transition-transform group-open:rotate-45 shrink-0">+</span>
           </summary>
           <p class="mt-3 text-sm text-indigo-900/80 font-medium leading-relaxed">
-            Sí. Cada día puedes reclamar un regalo de 50 monedas, y cada semana 1 diamante.
+            Sí. Cada día puedes reclamar un regalo de <span class="whitespace-nowrap">50 NeuroCoins</span>, y cada semana 1 Cristal.
           </p>
         </details>
 
@@ -1251,7 +1332,7 @@
         btnElement.classList.add('bg-pastelMint-100', 'border-pastelMint-600', 'text-pastelMint-700');
         playSoftTone(true);
         spawnPastelConfetti();
-        showSimFeedback(true, "✨ ¡Correcto! +25 monedas por reflejos rápidos.");
+        showSimFeedback(true, "✨ ¡Correcto! +25\u00A0NeuroCoins por reflejos rápidos.");
       } else {
         btnElement.classList.remove('bg-white', 'border-pastelLavender-200');
         btnElement.classList.add('bg-pastelRose-100', 'border-pastelRose-600', 'text-pastelRose-700');
@@ -1311,7 +1392,7 @@
       const titleEl = document.getElementById('sim-final-title');
       const descEl = document.getElementById('sim-final-desc');
       document.getElementById('sim-final-score').textContent = `${simState.score}/3`;
-      document.getElementById('sim-final-coins').textContent = `🪙 ${simState.coins}`;
+      document.getElementById('sim-final-coins').innerHTML = `<img src="assets/recursos/neurocoins.png" alt="" class="w-5 h-5 object-contain"> ${simState.coins}`;
 
       if (simState.score === 3) {
         titleEl.textContent = "¡Reflejos Legendarios!";
@@ -1319,10 +1400,10 @@
         spawnPastelConfetti();
       } else if (simState.score >= 1) {
         titleEl.textContent = "¡Buen Entrenamiento!";
-        descEl.textContent = "Sumaste monedas y las preguntas falladas te esperan en el Área de Repaso.";
+        descEl.textContent = "Sumaste NeuroCoins y las preguntas falladas te esperan en el Área de Repaso.";
       } else {
         titleEl.textContent = "¡A Calentar Neuronas!";
-        descEl.textContent = "En QuizBrain cada error es una oportunidad para repasar y ganar monedas.";
+        descEl.textContent = "En QuizBrain cada error es una oportunidad para repasar y ganar NeuroCoins.";
       }
     }
 
